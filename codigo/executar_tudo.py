@@ -13,7 +13,7 @@ from .metricas import calcular_metricas_referencia, calcular_metricas_ripe
 from .normalizar_caminhos import normalizar
 
 
-def principal() -> None:
+def main() -> None:
     analisador = argparse.ArgumentParser(description=__doc__)
     analisador.add_argument("--configuracao")
     analisador.add_argument("--com-ripe", action="store_true")
@@ -30,4 +30,4 @@ def principal() -> None:
 
 
 if __name__ == "__main__":
-    principal()
+    main()

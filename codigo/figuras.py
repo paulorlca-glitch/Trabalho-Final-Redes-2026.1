@@ -242,7 +242,7 @@ def gerar(caminho_configuracao: str | None = None) -> None:
     print(f"Figuras gravadas em {diretorio_figuras}")
 
 
-def principal() -> None:
+def main() -> None:
     analisador = argparse.ArgumentParser(description=__doc__)
     analisador.add_argument("--configuracao")
     argumentos = analisador.parse_args()
@@ -250,4 +250,4 @@ def principal() -> None:
 
 
 if __name__ == "__main__":
-    principal()
+    main()

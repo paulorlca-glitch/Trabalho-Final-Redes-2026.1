@@ -71,7 +71,7 @@ def coletar(caminho_configuracao: str | None = None, data_hora: str | None = Non
     print(f"Respostas da RIPEstat salvas em {diretorio_brutos}")
 
 
-def principal() -> None:
+def main() -> None:
     analisador = argparse.ArgumentParser(description=__doc__)
     analisador.add_argument("--configuracao", help="Caminho para o arquivo YAML de configuração")
     analisador.add_argument(
@@ -83,4 +83,4 @@ def principal() -> None:
 
 
 if __name__ == "__main__":
-    principal()
+    main()

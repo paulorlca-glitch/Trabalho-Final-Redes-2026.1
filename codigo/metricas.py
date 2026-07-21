@@ -203,7 +203,7 @@ def calcular_metricas_ripe(caminho_configuracao: str | None = None) -> None:
     print("Métricas dos caminhos RIPE geradas")
 
 
-def principal() -> None:
+def main() -> None:
     analisador = argparse.ArgumentParser(description=__doc__)
     analisador.add_argument("--configuracao")
     analisador.add_argument(
@@ -220,4 +220,4 @@ def principal() -> None:
 
 
 if __name__ == "__main__":
-    principal()
+    main()

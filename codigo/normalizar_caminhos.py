@@ -110,7 +110,7 @@ def normalizar(caminho_configuracao: str | None = None) -> Path:
     return caminho_saida
 
 
-def principal() -> None:
+def main() -> None:
     analisador = argparse.ArgumentParser(description=__doc__)
     analisador.add_argument("--configuracao")
     argumentos = analisador.parse_args()
@@ -118,4 +118,4 @@ def principal() -> None:
 
 
 if __name__ == "__main__":
-    principal()
+    main()
