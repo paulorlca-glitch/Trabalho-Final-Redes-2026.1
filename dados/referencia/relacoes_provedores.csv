@@ -1,0 +1,9 @@
+asn_cliente,nome_cliente,pais_cliente,asn_provedor,nome_provedor,pais_provedor,escopo,base_relacao,url_fonte,data_coleta
+27759,ACCESS HAITI S.A.,HT,174,Cogent Communications,US,externo,classificação como provedor direto,https://ipinfo.io/AS27759,2026-07-17
+27759,ACCESS HAITI S.A.,HT,52412,BW TELECOM SRL,DO,externo,classificação como provedor direto,https://ipinfo.io/AS27759,2026-07-17
+27653,Alpha Communications Network / Digicel Haiti,HT,33576,Digicel Jamaica,JM,externo,classificação como provedor direto,https://ipinfo.io/AS27653,2026-07-17
+52260,Télécommunications de Haïti / Natcom,HT,23520,Columbus Networks USA,US,externo,classificação como provedor direto,https://ipinfo.io/AS52260,2026-07-17
+52260,Télécommunications de Haïti / Natcom,HT,32270,LD Telecommunications,US,externo,classificação como provedor direto,https://ipinfo.io/AS52260,2026-07-17
+263685,SOGEBANK,HT,27759,ACCESS HAITI S.A.,HT,domestico,listado como cliente do provedor,https://ipinfo.io/AS27759,2026-07-17
+263685,SOGEBANK,HT,27653,Alpha Communications Network / Digicel Haiti,HT,domestico,listado como cliente do provedor,https://ipinfo.io/AS27653,2026-07-17
+271897,UNIBANK S.A.,HT,27653,Alpha Communications Network / Digicel Haiti,HT,domestico,listado como cliente do provedor,https://ipinfo.io/AS27653,2026-07-17

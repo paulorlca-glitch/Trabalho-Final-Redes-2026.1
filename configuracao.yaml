@@ -1,0 +1,13 @@
+projeto:
+  data_hora_retrato: "2026-07-16T16:00:00Z"
+  asns_alvo: [27759, 27653, 52260, 263685, 271897]
+
+caminhos:
+  brutos: dados/brutos
+  referencia: dados/referencia
+  processados: dados/processados
+  figuras: figuras
+
+analise:
+  quantidade_top: 5
+  desconsiderar_primeiro_asn_no_comprimento: false

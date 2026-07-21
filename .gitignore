@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Arquivos gerados durante a execução
+dados/brutos/*.json
+dados/processados/*.csv
+figuras/*.png

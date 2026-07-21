@@ -1,0 +1,6 @@
+asn,nome,categoria,pais,prefixos_anunciados,quantidade_enderecos_ipv4,comprimento_medio_caminho_as,pares_bgp_observados,provedores_diretos,prefixos_ipv6,prefixos_rpki_validos,prefixos_rpki_invalidos,fonte,url_fonte,data_coleta,observacoes
+27759,ACCESS HAITI S.A.,operador,HT,166,100864,5.549,4,2,1,145,1,Hurricane Electric BGP Toolkit,https://bgp.he.net/AS27759,2026-07-17,"Página detalhada, os campos podem possuir datas de atualização diferentes"
+27653,Alpha Communications Network / Digicel Haiti,operador,HT,64,22528,5.171,3,1,1,0,0,Hurricane Electric BGP Toolkit,https://bgp.he.net/AS27653,2026-07-17,"O total anunciado inclui prefixos IPv4 e IPv6"
+52260,Télécommunications de Haïti / Natcom,operador,HT,37,28672,4.828,2,2,0,0,0,Hurricane Electric BGP Toolkit,https://bgp.he.net/AS52260,2026-07-17,"Página detalhada"
+263685,SOGEBANK,institucional,HT,1,256,,3,2,0,,,RIPEstat e IPinfo,https://stat.ripe.net/resource/AS263685,2026-07-17,"Incluído para representar uma pequena rede institucional, a quantidade de provedores foi inferida pelas listas de clientes dos provedores"
+271897,UNIBANK S.A.,institucional,HT,1,256,,1,1,0,,,IPinfo,https://ipinfo.io/AS271897,2026-07-17,"Incluído para representar uma pequena rede institucional"
