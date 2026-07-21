@@ -1,5 +1,5 @@
 projeto:
-  data_hora_retrato: "2026-07-16T16:00:00Z"
+  data_hora_snapshot: "2026-07-16T16:00:00Z"
   asns_alvo: [27759, 27653, 52260, 263685, 271897]
 
 caminhos:
